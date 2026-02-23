@@ -1,0 +1,11 @@
+{
+  "compilerOptions": {
+    "baseUrl": ".",
+    "paths": {
+      "@/*": ["src/*"],
+      "@components/*": ["src/components/*"],
+      "@views/*": ["src/views/*","src/api/*","src/libs/*"]
+    }
+  },
+  "include": ["src/**/*.js", "src/**/*.vue"]
+}
